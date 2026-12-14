@@ -1,0 +1,599 @@
+{
+  "source_url": "https://www.primebook.in/primeos",
+  "job_id": "034e0bf37b9ad606",
+  "brand": "Primebook",
+  "title": "Primebook - India's First AI-Powered Android Laptop Brand",
+  "description": "Explore the Android-based Primebook laptops under 40000 for students, professionals and everyday use. Compare models and find the right Primebook for your needs and budget.",
+  "language": "en",
+  "palette": {
+    "background": "#000000",
+    "text": "#b7ff00",
+    "accent": "#b7ff00",
+    "top_colors": [
+      "#000000",
+      "#b7ff00",
+      "#ffffff",
+      "#bc7f39",
+      "#0a1a3a",
+      "#161a10",
+      "#162200",
+      "#243300",
+      "#0c1200",
+      "#0c0c0b"
+    ],
+    "css_variables": {
+      "--tw-gradient-from": "#000000",
+      "--tw-gradient-via": "#000000",
+      "--tw-gradient-to": "#000000",
+      "--tw-shadow": "#000000",
+      "--tw-inset-shadow": "#000000",
+      "--tw-ring-shadow": "#000000",
+      "--tw-inset-ring-shadow": "#000000",
+      "--tw-ring-offset-color": "#ffffff",
+      "--tw-ring-offset-shadow": "#000000",
+      "--color-red-400": "#ff6568",
+      "--color-red-500": "#fb2c36",
+      "--color-neutral-800": "#262626",
+      "--color-black": "#000000",
+      "--color-white": "#ffffff"
+    },
+    "scheme": "dark"
+  },
+  "fonts": {
+    "families": [
+      "switzer",
+      "clashDisplay",
+      "nippo",
+      "clashDisplay Fallback"
+    ],
+    "links": []
+  },
+  "navigation": [
+    {
+      "label": "Primebook",
+      "to": "/"
+    },
+    {
+      "label": "PrimeOS",
+      "to": "/primeos"
+    },
+    {
+      "label": "PrimeTAB",
+      "to": "/primetab"
+    },
+    {
+      "label": "Bulk Order",
+      "to": "/bulk-order"
+    },
+    {
+      "label": "Blog",
+      "to": "/blog"
+    },
+    {
+      "label": "Contact Us",
+      "to": "/contact-us"
+    },
+    {
+      "label": "FAQ",
+      "to": "/faq"
+    }
+  ],
+  "logo": {
+    "alt": "Primebook",
+    "src": "/images/header/logo-primebook.webp"
+  },
+  "hero": {
+    "headline": "BE PRIME AND DIFFERENT",
+    "sub": "The new generation has a new way of doing things. Deadlines met from bed and gaming breaks between presentations. So why should they settle for a traditional laptop?",
+    "cta": []
+  },
+  "sections": [
+    {
+      "tag": "section",
+      "class": "relative min-h-svh w-full overflow-hidden bg-prime-black",
+      "heading": "BE PRIME AND DIFFERENT",
+      "text": "The new generation has a new way of doing things. Deadlines met from bed and gaming breaks between presentations. So why should th",
+      "buttons": [],
+      "images": 1,
+      "svgs": 2,
+      "forms": 0,
+      "items": 3,
+      "kind": "hero"
+    },
+    {
+      "tag": "section",
+      "class": "relative w-full h-lvh [@media(max-height:420px)_and_(orienta",
+      "heading": "Primebook 3",
+      "text": "Bolder. Banger. Better than ever",
+      "buttons": [],
+      "images": 6,
+      "svgs": 0,
+      "forms": 0,
+      "items": 0,
+      "kind": "section"
+    },
+    {
+      "tag": "section",
+      "class": "relative h-lvh w-full overflow-hidden cv-auto [@media(min-wi",
+      "heading": "",
+      "text": "",
+      "buttons": [],
+      "images": 0,
+      "svgs": 0,
+      "forms": 0,
+      "items": 0,
+      "kind": "section"
+    },
+    {
+      "tag": "section",
+      "class": "",
+      "heading": "Experience PrimeOS",
+      "text": "India's first laptop OS, fueling Primebook.",
+      "buttons": [],
+      "images": 6,
+      "svgs": 0,
+      "forms": 0,
+      "items": 0,
+      "kind": "section"
+    },
+    {
+      "tag": "section",
+      "class": "relative w-full h-lvh bg-prime-black overflow-hidden hidden ",
+      "heading": "For Every Prime Character Energy",
+      "text": "",
+      "buttons": [],
+      "images": 7,
+      "svgs": 0,
+      "forms": 0,
+      "items": 0,
+      "kind": "section"
+    },
+    {
+      "tag": "div",
+      "class": "wide:hidden",
+      "heading": "For Every Prime Character Energy",
+      "text": "For those who stay ahead of the pace.",
+      "buttons": [],
+      "images": 15,
+      "svgs": 0,
+      "forms": 0,
+      "items": 0,
+      "kind": "section"
+    },
+    {
+      "tag": "section",
+      "class": "relative w-full overflow-hidden bg-prime-black py-12 [@media",
+      "heading": "YOU COMMAND. IT EXECUTES.",
+      "text": "Create, order, schedule, research and more. PrimeAGNT takes your tasks from prompt to completion.",
+      "buttons": [],
+      "images": 7,
+      "svgs": 2,
+      "forms": 0,
+      "items": 0,
+      "kind": "section"
+    },
+    {
+      "tag": "section",
+      "class": "relative z-10 bg-prime-black",
+      "heading": "Why Different? Why Different?",
+      "text": "",
+      "buttons": [],
+      "images": 12,
+      "svgs": 0,
+      "forms": 0,
+      "items": 0,
+      "kind": "section"
+    },
+    {
+      "tag": "section",
+      "class": "relative",
+      "heading": "Cared By Us. Loved By You.",
+      "text": "After Sales Service",
+      "buttons": [],
+      "images": 8,
+      "svgs": 2,
+      "forms": 0,
+      "items": 0,
+      "kind": "section"
+    },
+    {
+      "tag": "section",
+      "class": "relative w-full min-h-lvh overflow-hidden cv-auto",
+      "heading": "PRIMEBOOK IN NEWS",
+      "text": "Catch Primebook making headlines with deep-tech innovations, bold launches and ideas that are Prime & Different.",
+      "buttons": [],
+      "images": 0,
+      "svgs": 0,
+      "forms": 0,
+      "items": 0,
+      "kind": "section"
+    },
+    {
+      "tag": "section",
+      "class": "relative bg-prime-black pt-20 pb-12 lg:pt-24 lg:pb-14 cv-aut",
+      "heading": "Primebook Promise To You",
+      "text": "Refund & Shipping Policy",
+      "buttons": [],
+      "images": 5,
+      "svgs": 1,
+      "forms": 0,
+      "items": 0,
+      "kind": "section"
+    }
+  ],
+  "footer": {
+    "text": "Pages Policies Products Top Blogs Bulk Order PrimeOS Blog FAQs Repair And Service Center Service Center List Contact Us Buy Primebook Terms and Conditions Primebook Warranty Policy Refund & Return Policy Privacy Policy E",
+    "links": [
+      {
+        "label": "Bulk Order",
+        "to": "/bulk-order"
+      },
+      {
+        "label": "PrimeOS",
+        "to": "/primeos"
+      },
+      {
+        "label": "Blog",
+        "to": "/blog"
+      },
+      {
+        "label": "FAQs",
+        "to": "/faq"
+      },
+      {
+        "label": "Repair And Service Center",
+        "to": "/repair-and-service-center"
+      },
+      {
+        "label": "Service Center List",
+        "to": "/service-center-list"
+      },
+      {
+        "label": "Contact Us",
+        "to": "/contact-us"
+      },
+      {
+        "label": "Buy Primebook",
+        "to": "https://shop.primebook.in/"
+      },
+      {
+        "label": "Terms and Conditions",
+        "to": "/terms-and-conditions"
+      },
+      {
+        "label": "Primebook Warranty Policy",
+        "to": "/warranty-policy"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "route": "/primeos",
+      "title": "PrimeOS - Primebook's Operating System for Laptops",
+      "type": "page",
+      "words": 454
+    },
+    {
+      "route": "/",
+      "title": "Primebook - India's First AI-Powered Android Laptop Brand",
+      "type": "home",
+      "words": 1840
+    },
+    {
+      "route": "/about-us",
+      "title": "About Primebook - Our Journey in Computing",
+      "type": "page",
+      "words": 463
+    },
+    {
+      "route": "/bulk-order",
+      "title": "Bulk Orders - Primebook Laptops for Institutions, NGOs, Enterprises & Government",
+      "type": "page",
+      "words": 654
+    },
+    {
+      "route": "/contact-us",
+      "title": "Contact Primebook Team",
+      "type": "page",
+      "words": 634
+    },
+    {
+      "route": "/faq",
+      "title": "Primebook FAQs - Hardware, Software, PrimeOS, Support & More",
+      "type": "page",
+      "words": 1582
+    },
+    {
+      "route": "/blog",
+      "title": "Primebook Blogs - Technology, Education, Student Life & More",
+      "type": "listing",
+      "words": 523
+    },
+    {
+      "route": "/warranty-policy",
+      "title": "Primebook Warranty Policy - Product Warranty & Support",
+      "type": "page",
+      "words": 1291
+    },
+    {
+      "route": "/terms-and-conditions",
+      "title": "Primebook - Terms & Conditions",
+      "type": "page",
+      "words": 739
+    },
+    {
+      "route": "/privacy-policy",
+      "title": "Primebook - Privacy Policy",
+      "type": "page",
+      "words": 4654
+    },
+    {
+      "route": "/repair-and-service-center",
+      "title": "Primebook - Repair & Service Center Near You",
+      "type": "page",
+      "words": 219
+    },
+    {
+      "route": "/service-center-list",
+      "title": "Primebook Service Center List - Service Centers Near You",
+      "type": "page",
+      "words": 4703
+    }
+  ],
+  "images": [
+    {
+      "file": "poster.webp",
+      "kind": "image",
+      "local": "/site-assets/e49e95afb0b6e4b906d2.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "poster.webp",
+      "kind": "image",
+      "local": "/site-assets/8f6ac62af338d2524094.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "favicon.ico",
+      "kind": "icon",
+      "local": "/site-assets/ab78c7f152383edb2055.ico",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "apple-icon.png",
+      "kind": "icon",
+      "local": "/site-assets/f314420837498b270c7d.png",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "logo-primebook.webp",
+      "kind": "image",
+      "local": "/site-assets/d0868d29e90f401644d1.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-3ec14dd2d666.svg",
+      "kind": "icon",
+      "local": "/site-assets/3ec14dd2d666368b1467.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "1.webp",
+      "kind": "image",
+      "local": "/site-assets/0093eec3cfa892abd17e.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "1.webp",
+      "kind": "image",
+      "local": "/site-assets/50e92b83a2fcdbc6eaea.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "2.webp",
+      "kind": "image",
+      "local": "/site-assets/ca8b04ad332cd096ccf0.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "2.webp",
+      "kind": "image",
+      "local": "/site-assets/9ec77fb1bdeb1ced8d71.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "3.webp",
+      "kind": "image",
+      "local": "/site-assets/56db31b0d4ea7e7cff67.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "3.webp",
+      "kind": "image",
+      "local": "/site-assets/7c56720c130e22b204dd.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "4.webp",
+      "kind": "image",
+      "local": "/site-assets/374fb7947931b57d84a3.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "4.webp",
+      "kind": "image",
+      "local": "/site-assets/5c47f529344d36485608.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "5.webp",
+      "kind": "image",
+      "local": "/site-assets/ff05ba209c704a31eab9.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "5.webp",
+      "kind": "image",
+      "local": "/site-assets/8e37bb5ce13397ab91ef.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-f5a618989eba.svg",
+      "kind": "icon",
+      "local": "/site-assets/f5a618989eba59e23166.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-3b45344460b4.svg",
+      "kind": "icon",
+      "local": "/site-assets/3b45344460b4f84f9645.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "primeoffice-icon.webp",
+      "kind": "image",
+      "local": "/site-assets/a22a307c1674922f5cfe.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "primedocs.webp",
+      "kind": "image",
+      "local": "/site-assets/9035da9968c05cd2394d.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "primesheet.webp",
+      "kind": "image",
+      "local": "/site-assets/7d1c6cc5b7fa0c298c5a.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "primepresent.webp",
+      "kind": "image",
+      "local": "/site-assets/9e988e516dca554eeae8.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-6f3310f7ac44.svg",
+      "kind": "icon",
+      "local": "/site-assets/6f3310f7ac44f3ba190f.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-dd602a590101.svg",
+      "kind": "icon",
+      "local": "/site-assets/dd602a590101d6fbeaef.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "laptop-primeos.webp",
+      "kind": "image",
+      "local": "/site-assets/9097cdeb9dbf51c7e298.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "shield.webp",
+      "kind": "image",
+      "local": "/site-assets/a834559a49b5f909b6ba.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "security-updates.webp",
+      "kind": "image",
+      "local": "/site-assets/85c941b1faaac26dcc47.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "bug-fixes.webp",
+      "kind": "image",
+      "local": "/site-assets/57ca1cfdbe1b761892f9.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "performance.webp",
+      "kind": "image",
+      "local": "/site-assets/80a958eb98e2f743fcdc.webp",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "android-os.webp",
+      "kind": "image",
+      "local": "/site-assets/741ceffbf275b090f1c6.webp",
+      "w": null,
+      "h": null
+    }
+  ],
+  "forms": [
+    {
+      "page": "/primeos",
+      "method": null,
+      "fields": "[{'tag': 'button', 'type': 'submit', 'name': None, 'id': None, 'label': 'Open navigation menu', 'placeholder': None, 'required': False, 'disabled': False, 'dom_"
+    },
+    {
+      "page": "/",
+      "method": null,
+      "fields": "[{'tag': 'button', 'type': 'submit', 'name': None, 'id': None, 'label': 'Open navigation menu', 'placeholder': None, 'required': False, 'disabled': False, 'dom_"
+    },
+    {
+      "page": "/about-us",
+      "method": null,
+      "fields": "[{'tag': 'button', 'type': 'submit', 'name': None, 'id': None, 'label': 'Open navigation menu', 'placeholder': None, 'required': False, 'disabled': False, 'dom_"
+    },
+    {
+      "page": "/bulk-order",
+      "method": null,
+      "fields": "[{'tag': 'button', 'type': 'submit', 'name': None, 'id': None, 'label': 'Open navigation menu', 'placeholder': None, 'required': False, 'disabled': False, 'dom_"
+    }
+  ],
+  "inline_svg_icons": 34,
+  "replica": {
+    "pages": [
+      "/primeos",
+      "/",
+      "/about-us",
+      "/bulk-order",
+      "/contact-us",
+      "/faq",
+      "/blog",
+      "/warranty-policy",
+      "/terms-and-conditions",
+      "/privacy-policy",
+      "/repair-and-service-center",
+      "/service-center-list"
+    ],
+    "shared_components": [
+      "FixedHeader",
+      "FixedHeader2",
+      "RelativeFooter"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "source_url": "https://www.primebook.in/primeos",
+  "scrape_job": "034e0bf37b9ad606",
+  "created": 1797072155.123462,
+  "pages": [
+    {
+      "route": "/",
+      "file": "src/pages/Home/index.jsx",
+      "component": "Home"
+    },
+    {
+      "route": "/about-us",
+      "file": "src/pages/AboutUsPage/index.jsx",
+      "component": "AboutUsPage"
+    },
+    {
+      "route": "/blog",
+      "file": "src/pages/BlogPage/index.jsx",
+      "component": "BlogPage"
+    },
+    {
+      "route": "/bulk-order",
+      "file": "src/pages/BulkOrderPage/index.jsx",
+      "component": "BulkOrderPage"
+    },
+    {
+      "route": "/contact-us",
+      "file": "src/pages/ContactUsPage/index.jsx",
+      "component": "ContactUsPage"
+    },
+    {
+      "route": "/faq",
+      "file": "src/pages/FaqPage/index.jsx",
+      "component": "FaqPage"
+    },
+    {
+      "route": "/primeos",
+      "file": "src/pages/PrimeosPage/index.jsx",
+      "component": "PrimeosPage"
+    },
+    {
+      "route": "/privacy-policy",
+      "file": "src/pages/PrivacyPolicyPage/index.jsx",
+      "component": "PrivacyPolicyPage"
+    },
+    {
+      "route": "/repair-and-service-center",
+      "file": "src/pages/RepairAndServiceCenterPage/index.jsx",
+      "component": "RepairAndServiceCenterPage"
+    },
+    {
+      "route": "/service-center-list",
+      "file": "src/pages/ServiceCenterListPage/index.jsx",
+      "component": "ServiceCenterListPage"
+    },
+    {
+      "route": "/terms-and-conditions",
+      "file": "src/pages/TermsAndConditionsPage/index.jsx",
+      "component": "TermsAndConditionsPage"
+    },
+    {
+      "route": "/warranty-policy",
+      "file": "src/pages/WarrantyPolicyPage/index.jsx",
+      "component": "WarrantyPolicyPage"
+    }
+  ]
+}
